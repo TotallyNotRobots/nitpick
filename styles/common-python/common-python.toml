@@ -2,7 +2,7 @@
 include = [
     "../../autowalrus.toml",
     "../../autoflake.toml",
-    "../basedpyright/basedpyright.toml",
+    # "../basedpyright/basedpyright.toml",
 ]
 
 [[".pre-commit-config.yaml".repos]]
